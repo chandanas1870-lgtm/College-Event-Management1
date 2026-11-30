@@ -13,3 +13,13 @@ Event ID: E103
 Event Name: Sports Day
 Date: 22-12-2026
 Description: Indoor and outdoor sports competitions.
+
+Event ID: E104
+Event Name: Science Exhibition
+Date: 26-12-2026
+Description: Display of science models and innovations.
+
+Event ID: E105
+Event Name: Alumni Meet
+Date: 30-12-2026
+Description: Meeting and interaction with college alumni.
