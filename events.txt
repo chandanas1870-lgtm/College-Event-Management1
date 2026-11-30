@@ -1,0 +1,15 @@
+
+Event ID: E101
+Event Name: Technical Fest
+Date: 15-12-2026
+Description: Technical competitions and project demonstrations.
+
+Event ID: E102
+Event Name: Cultural Fest
+Date: 18-12-2026
+Description: Dance, music, and cultural performances.
+
+Event ID: E103
+Event Name: Sports Day
+Date: 22-12-2026
+Description: Indoor and outdoor sports competitions.

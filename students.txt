@@ -1,0 +1,25 @@
+
+Student 1
+Name: Rahul
+Register Number: 101
+Event: Technical Fest
+
+Student 2
+Name: Priya
+Register Number: 102
+Event: Cultural Fest
+
+Student 3
+Name: Amit
+Register Number: 103
+Event: Sports Day
+
+Student 4
+Name: Sneha
+Register Number: 104
+Event: Technical Fest
+
+Student 5
+Name: Kiran
+Register Number: 105
+Event: Cultural Fest

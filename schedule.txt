@@ -1,0 +1,17 @@
+
+College Event Schedule
+
+Event: Technical Fest
+Date: 15-12-2026
+Time: 10:00 AM to 4:00 PM
+Venue: Computer Science Block
+
+Event: Cultural Fest
+Date: 18-12-2026
+Time: 9:00 AM to 5:00 PM
+Venue: College Auditorium
+
+Event: Sports Day
+Date: 22-12-2026
+Time: 8:00 AM to 3:00 PM
+Venue: College Playground
