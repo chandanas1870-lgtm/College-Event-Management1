@@ -28,3 +28,7 @@ This project manages upcoming college events, student registrations, and event s
 
 
 
+## Development Team
+
+Developed by the College Event Management Project Team.
+
