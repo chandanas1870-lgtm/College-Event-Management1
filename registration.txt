@@ -1,0 +1,5 @@
+
+Student Name: Rahul
+Register Number: 101
+Event Name: Technical Fest
+Registration Date: 01-12-2026
